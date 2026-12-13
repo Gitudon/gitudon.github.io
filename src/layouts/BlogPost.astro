@@ -62,7 +62,7 @@ const { title, description, category, pubDate, updatedDate, heroImage } =
 		<main>
 			<article>
 				<div class="hero-image">
-					{(<img src={heroImage || TEST_IMG} alt="" />)}
+					{<img src={heroImage || TEST_IMG} alt="" />}
 				</div>
 				<div class="prose">
 					<div class="title">
@@ -70,14 +70,12 @@ const { title, description, category, pubDate, updatedDate, heroImage } =
 						<p>Category: {category || "その他"}</p>
 						<div class="date">
 							<FormattedDate date={pubDate} />
-							{
-								updatedDate && (
-									<div class="last-updated-on">
-										( Last updated on{" "}
-										<FormattedDate date={updatedDate} />)
-									</div>
-								)
-							}
+							{updatedDate && (
+								<div class="last-updated-on">
+									( Last updated on{" "}
+									<FormattedDate date={updatedDate} />)
+								</div>
+							)}
 						</div>
 						<hr />
 					</div>
