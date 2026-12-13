@@ -112,33 +112,29 @@ const posts = (await getCollection("blog")).sort(
 		<main>
 			<section>
 				<ul>
-					{
-						posts.map((post) => (
-							<li>
-								<a href={"/blog/" + post.id + "/"}>
-									<img
-										src={post.data.heroImage || TEST_IMG}
-										alt=""
+					{posts.map((post) => (
+						<li>
+							<a href={"/blog/" + post.id + "/"}>
+								<img
+									src={post.data.heroImage || TEST_IMG}
+									alt=""
+								/>
+								<h4 class="title">
+									{post.data.title || "No title"}
+								</h4>
+								{/* 【変更】class="category" を追加 */}
+								<p class="category">
+									Category:
+									{post.data.category || "その他"}
+								</p>
+								<p class="date">
+									<FormattedDate
+										date={post.data.pubDate || new Date()}
 									/>
-									<h4 class="title">
-										{post.data.title || "No title"}
-									</h4>
-									{/* 【変更】class="category" を追加 */}
-									<p class="category">
-										Category:
-										{post.data.category || "その他"}
-									</p>
-									<p class="date">
-										<FormattedDate
-											date={
-												post.data.pubDate || new Date()
-											}
-										/>
-									</p>
-								</a>
-							</li>
-						))
-					}
+								</p>
+							</a>
+						</li>
+					))}
 				</ul>
 			</section>
 		</main>

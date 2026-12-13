@@ -32,23 +32,42 @@ import {
 	<body>
 		<Header />
 		<main>
-			<h1 class="title">Udonの<br />ホームページ</h1>
+			<h1 class="title">
+				Udonの
+				<br />
+				ホームページ
+			</h1>
 			<p>こんにちは。Udonと申します。</p>
 			<h3>掲載しているもの</h3>
 			<ul>
-				<li><a href="/about">自己紹介</a></li>
+				<li>
+					<a href="/about">自己紹介</a>
+				</li>
 				<li>
 					<a href="/blog">ブログ</a>
 					<ul>
 						<li>個人的な話題や成果物の話を書きます</li>
 					</ul>
 				</li>
-				<li><a href="/career">経歴</a></li>
+				<li>
+					<a href="/career">経歴</a>
+				</li>
+				<li>
+					<a href="/deliverables">成果物</a>
+				</li>
 			</ul>
 			<h3>リンク集</h3>
 			<ul>
-				<li><a href={TWITTER_URL} target="_blank">Twitter(現X)</a></li>
-				<li><a href={GITHUB_URL} target="_blank">GitHub</a></li>
+				<li>
+					<a href={TWITTER_URL} target="_blank">
+						Twitter(現X)
+					</a>
+				</li>
+				<li>
+					<a href={GITHUB_URL} target="_blank">
+						GitHub
+					</a>
+				</li>
 				<li>
 					<a href="https://htn-udon.hatenablog.com/">はてなブログ</a>
 					<ul>
@@ -71,9 +90,9 @@ import {
 					<a href="https://atcoder.jp/users/ccc_udon">AtCoder</a>
 					<ul>
 						<li>
-							茶色(<FormattedDate
-								date={new Date("2026-06-28")}
-							/>時点)
+							茶色(
+							<FormattedDate date={new Date("2026-06-28")} />
+							時点)
 						</li>
 					</ul>
 				</li>
@@ -87,7 +106,9 @@ import {
 			<h3>このページの技術スタック</h3>
 			<ul>
 				<li>
-					<a href="https://astro.build/" target="_blank">Astro.js</a>
+					<a href="https://astro.build/" target="_blank">
+						Astro.js
+					</a>
 				</li>
 				<li>HTML/CSS</li>
 				<li>JavaScript</li>
@@ -96,7 +117,9 @@ import {
 			<h3>連絡先</h3>
 			<ul>
 				<li>
-					<a href={TWITTER_URL} target="_blank">Twitter(現X)-DM</a>
+					<a href={TWITTER_URL} target="_blank">
+						Twitter(現X)-DM
+					</a>
 				</li>
 				<li>{EMAIL_ADDRESS}</li>
 			</ul>
